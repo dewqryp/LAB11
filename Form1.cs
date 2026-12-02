@@ -44,7 +44,7 @@ public partial class Form1 : Form
         headerLabel.Dock = DockStyle.Fill;
         headerLabel.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
         headerLabel.TextAlign = ContentAlignment.MiddleCenter;
-        headerLabel.Font = new Font(Font.FontFamily, 16, FontStyle.Bold);
+        headerLabel.Font = new Font(Font.FontFamily, 12, FontStyle.Bold);
         headerPanel.Controls.Add(headerLabel);
 
         statusPanel.Name = "panelStatus";
@@ -88,11 +88,11 @@ public partial class Form1 : Form
         notesSplit.Name = "splitContainerNotes";
         notesSplit.Dock = DockStyle.Fill;
         notesSplit.Orientation = Orientation.Vertical;
-        notesSplit.SplitterDistance = 250;
+        notesSplit.Size = new Size(1000, 550);
         notesSplit.Panel1MinSize = 190;
         notesSplit.Panel2MinSize = 400;
         notesSplit.Margin = new Padding(8);
-
+        notesSplit.SplitterDistance = 250;
         var listGroup = new GroupBox
         {
             Name = "groupBoxNotes",
@@ -230,7 +230,7 @@ public partial class Form1 : Form
         };
         var author = new Label
         {
-            Text = "Разработчик: студент",
+            Text = "Разработчик: Ярошевский Ярослав",
             AutoSize = true,
             Margin = new Padding(4)
         };
